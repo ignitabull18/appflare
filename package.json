@@ -21,7 +21,9 @@
   },
   "pnpm": {
     "overrides": {
-      "@types/node": "22.20.4"
+      "@types/node": "22.20.4",
+      "seroval": "1.6.12",
+      "seroval-plugins": "1.6.12"
     }
   },
   "devDependencies": {
